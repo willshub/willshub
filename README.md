@@ -4,7 +4,7 @@
 
 📍 Detroit, Michigan
 
-I lead product teams that turn data and AI into practical tools. Lately that means conversational data agents and the platform layer that lets AI experiences work consistently across a large product portfolio. Before Visa I was a startup CEO taking an idea from prototype to beta, so I've worked on products at both zero-to-one and scale. I'm now going deeper on the engineering side through hands-on projects, so I can build and demo the things I talk about.
+I lead product teams that turn data and AI into practical tools. Lately that means conversational data agents and the platform layer that lets AI experiences work consistently across a large product portfolio. Before Visa I was a startup CEO taking an idea from prototype to beta, so I've worked on products at both zero-to-one and scale. I'm now going deeper on the engineering side through hands-on projects, so I can build and demo the things I talk about. 
 
 ## 🎓 Currently
 
